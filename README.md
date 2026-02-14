@@ -11,6 +11,6 @@ This project implements a Retrieval-Augmented Generation (RAG) MVP to answer int
 - Groq LLM
 
 ## Setup
-1. Create venv and install dependencies:
+Create venv and install dependencies:
 ```bash
 pip install -r requirements.txt
